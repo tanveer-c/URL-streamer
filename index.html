@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<meta name="description" content="URL Streamer is a simple browser-based video player. Paste a compatible video URL and enjoy easy video playback.">
+
+<meta name="keywords" content="URL Streamer, online video player, video URL player">
+
+<meta name="author" content="URL Streamer">
+
+<meta name="robots" content="index, follow">
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URL STREAMER</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>URL <span>streamer</span></h2>
+    </header>
+
+    <main>
+
+        <h1>URL streamer</h1>
+        <p>Paste your video URL and start watching.</p>
+
+       <div class="url-box">
+
+    <input
+        type="url"
+        id="videoURL"
+        placeholder="Paste video URL here..."
+    >
+
+    <button type="button" id="loadBtn">
+        LOAD VIDEO
+    </button>
+
+</div>
+
+        <div class="player-container">
+
+            <video id="videoPlayer" preload="metadata"></video>
+
+            <div class="controls">
+
+                <div class="progress-container">
+                    <input
+                        type="range"
+                        id="progressBar"
+                        min="0"
+                        max="100"
+                        value="0"
+                    >
+                </div>
+
+                <div class="control-buttons">
+
+                    <button onclick="skip(-10)">
+                        ↶ 10s
+                    </button>
+
+                    <button id="playPauseBtn" onclick="togglePlay()">
+                        ▶ Play
+                    </button>
+
+                    <button onclick="skip(10)">
+                        10s ↷
+                    </button>
+
+                    <span id="timeDisplay">
+                        00:00 / 00:00
+                    </span>
+
+                    <button onclick="toggleMute()">
+                        🔊
+                    </button>
+
+                    <button onclick="toggleFullscreen()">
+                        ⛶
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div id="status" class="status-box">
+    <span class="status-dot"></span>
+    <span class="status-text">Ready to play</span>
+</div>
+
+    </main>
+<!-- ABOUT SECTION -->
+<section class="about-area">
+
+    <div class="about-container">
+
+        <div class="about-top">
+            <span class="section-label">ABOUT THE PROJECT</span>
+            <h2>More About <span>URL Streamer</span></h2>
+            <p>
+                A simple and convenient way to play compatible
+                video URLs directly in your browser.
+            </p>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-card project-card">
+                <div class="about-icon">▶</div>
+                <h3>The Website</h3>
+                <p>
+                    URL Streamer is a personal web development
+                    project focused on simple video playback,
+                    a clean interface and useful player controls.
+                </p>
+                <span class="card-tag">MY PROJECT</span>
+            </div>
+
+            <div class="about-card developer-card">
+                <div class="about-icon">TD</div>
+                <h3>Tanveer Desai</h3>
+                <p>
+                    Computer Diploma Student
+                </p>
+                <p>
+                    I developed URL Streamer using HTML, CSS
+                    and JavaScript as part of my coding journey.
+                    I'm continuously learning and improving
+                    my programming skills through projects.
+                </p>
+                <span class="card-tag">THE DEVELOPER</span>
+            </div>
+
+        </div>
+
+        <div class="about-bottom">
+            BUILT WITH HTML · CSS · JAVASCRIPT
+        </div>
+
+    </div>
+
+</section>
+
+<div class="watermark">TD · URL STREAMER</div>
+<script src="script.js"></script>
+
+</body>
+</html>
